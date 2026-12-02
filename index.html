@@ -113,8 +113,8 @@
                     <figcaption>
                         <strong>TL;DR:</strong> WAM-Adapter freezes a compact 1.3B Video-DiT, adapts it with LoRA, and
                         directly reuses the multi-layer representations produced by a <em>single</em> current+future
-                        forward pass. It trains a competitive RoboTwin 2.0 WAM in just <strong>3.1 hours on four
-                        RTX 4090 GPUs</strong>, achieving 89.0% / 98.5% / 76.14% on RoboTwin 2.0, LIBERO, and
+                        forward pass. It trains a competitive WAM in just <strong>3.1 hours on four
+                            RTX 4090 GPUs</strong>, achieving 89.0% / 98.5% / 76.14% on RoboTwin 2.0, LIBERO, and
                         LIBERO-Plus with only 121M trainable parameters.
                     </figcaption>
                 </figure>
@@ -293,28 +293,28 @@
                         </div>
 
                         <div class="result-block">
-                            <figure class="figure-panel wide-figure">
-                                <img src="./static/images/results/real_world_evaluation.png"
-                                    alt="Real-world evaluation">
-                                <figcaption>
-                                    <strong>Real-world evaluation.</strong> On an AgileX PiPER robot, WAM-Adapter
-                                    achieves 83.3% average success across three tasks (85% / 75% / 90%), outperforming
-                                    Light-WAM by 30 points on average and approaching &pi;<sub>0.5</sub> (85.0%).
-                                </figcaption>
-                            </figure>
-                        </div>
-
-                        <div class="result-block">
-                            <figure class="figure-panel wide-figure">
-                                <img src="./static/images/results/qualitative_prediction_attention.png"
-                                    alt="Qualitative prediction and attention">
-                                <figcaption>
-                                    <strong>Spatial attention patterns.</strong> Spatial attention of the Current,
-                                    Early-Future, and Late-Future groups at the same interaction state within each
-                                    task &mdash; the groups attend to overlapping interaction regions with different
-                                    hotspot locations and extents.
-                                </figcaption>
-                            </figure>
+                            <div class="two-up-figures">
+                                <figure class="figure-panel compact-figure">
+                                    <img src="./static/images/results/real_world_evaluation.png"
+                                        alt="Real-world evaluation">
+                                    <figcaption>
+                                        <strong>Real-world evaluation.</strong> On an AgileX PiPER robot, WAM-Adapter
+                                        achieves 83.3% average success across three tasks (85% / 75% / 90%),
+                                        outperforming Light-WAM by 30 points on average and approaching
+                                        &pi;<sub>0.5</sub> (85.0%).
+                                    </figcaption>
+                                </figure>
+                                <figure class="figure-panel compact-figure">
+                                    <img src="./static/images/results/qualitative_prediction_attention.png"
+                                        alt="Qualitative prediction and attention">
+                                    <figcaption>
+                                        <strong>Spatial attention patterns.</strong> Spatial attention of the
+                                        Current, Early-Future, and Late-Future groups at the same interaction state
+                                        within each task &mdash; the groups attend to overlapping interaction regions
+                                        with different hotspot locations and extents.
+                                    </figcaption>
+                                </figure>
+                            </div>
                         </div>
                     </section>
                 </div>
